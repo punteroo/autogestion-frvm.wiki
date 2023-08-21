@@ -11,7 +11,7 @@ $ yarn add autogestion-frvm
 El paquete exporta el mismo cliente que wrappea todas las funciones del autogestión. Pero para poder consumirlo, tenés que autenticarte con tu usuario y contraseña de autogestión. Un ejemplo de autenticación e inicialización del cliente sería:
 ```js
 // Usando Javascript
-const { Autogestion } = require('autogestion-frvm');
+const Autogestion = require('autogestion-frvm');
 
 const { AUTOGESTION_USER, AUTOGESTION_PASSWORD } = process.env;
 const cliente = new Autogestion(AUTOGESTION_USER, AUTOGESTION_PASSWORD);
@@ -22,7 +22,7 @@ cliente.authenticate().then((student) => {
 ```
 ```ts
 // Usando Typescript
-import { Autogestion, Student } from 'autogestion-frvm';
+import Autogestion, { Student } from 'autogestion-frvm';
 
 const { AUTOGESTION_USER, AUTOGESTION_PASSWORD } = process.env;
 const cliente = new Autogestion(AUTOGESTION_USER, AUTOGESTION_PASSWORD);
